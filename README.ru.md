@@ -4,6 +4,10 @@
 
 Аналитика для магазина на MoonShine (`schilinskialexander/moonshine-shop`) в [MoonShine](https://getmoonshine.app) v5 (Laravel 13). Графики построены на [`moonshine/apexcharts`](https://github.com/moonshine-software/apexcharts).
 
+![moonshine-analytics: Снимок экрана 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-analytics/main/docs/images/analytics.png)
+
+![moonshine-analytics: Снимок экрана 2](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-analytics/main/docs/images/analytics-sales.png)
+
 ## Страницы (меню «Аналитика»)
 
 | Страница | Содержание |

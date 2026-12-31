@@ -4,6 +4,10 @@
 
 Analytics for the MoonShine shop (`schilinskialexander/moonshine-shop`) in [MoonShine](https://getmoonshine.app) v5 (Laravel 13). Charts via [`moonshine/apexcharts`](https://github.com/moonshine-software/apexcharts).
 
+![moonshine-analytics: Screenshot 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-analytics/main/docs/images/analytics.png)
+
+![moonshine-analytics: Screenshot 2](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-analytics/main/docs/images/analytics-sales.png)
+
 ## Pages (menu “Analytics”)
 
 | Page | Content |
